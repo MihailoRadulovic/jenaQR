@@ -204,12 +204,13 @@ const drinks = [
     category: "Vina",
     icon: "FaWineGlassAlt ",
     items: [
-      { name: "Međaš belo", capacity: "0.187l", price: "320 RSD" },
+      // Privremeno izbačeno iz menija (decembar 2026), za vraćanje samo obrisati "// " ispred:
+      // { name: "Međaš belo", capacity: "0.187l", price: "320 RSD" },
       { name: "Plataže roze", capacity: "0.187l", price: "320 RSD" },
       { name: "Stota stuza", capacity: "0.187l", price: "420 RSD" },
       { name: "Vranac pro corde", capacity: "0.187l", price: "420 RSD" },
       { name: "Kupinovo vino", capacity: "0.187l", price: "330 RSD" },
-      { name: "Somersby (jabuka,mango)", capacity: "0.33l", price: "330 RSD" },
+      { name: "Somersby (jabuka,mango)", capacity: "0.33l", price: "310 RSD" },
       { name: "Kuvano vino", capacity: "0.3l", price: "400 RSD" },
     ],
     photo: wine,
